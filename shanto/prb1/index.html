@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password we can made and test in iwt lab</title>
+</head>
+<body>
+  <input type="text" id="password" maxlength="8" placeholder="Enter password">
+  <button onclick="check()">Check</button>
+  <p id="result"></p>
+
+  <script>
+    function check() {
+      let p = document.getElementById("password").value;
+      let r = document.getElementById("result");
+      let valid = p.length === 8
+                  
+                 
+      r.innerText = valid ? "valid" : "no";
+    }
+  </script>
+</body>
+</html>
